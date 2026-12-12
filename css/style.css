@@ -11,6 +11,10 @@ body {
     line-height: 1.5;
 }
 
+.button, a, .badge, .qa-answer, .qa-question, .banner-content{
+    user-select: none
+}
+
 a {
     text-decoration: none;
     color: inherit;
@@ -563,7 +567,6 @@ button {
 
 .qa-icon {
     transition: transform 0.3s ease;
-    flex-shrink: 0;
 }
 
 .qa-icon {
